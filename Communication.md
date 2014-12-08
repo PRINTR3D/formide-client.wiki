@@ -79,7 +79,8 @@ The core sends message back via these channels:
 
 #### queue
 - GET /api/queue
-- GET /api/queue/:id- DELETE /api/queue/:id
+- GET /api/queue/:id
+- DELETE /api/queue/:id
 
 #### session
 - POST /login
