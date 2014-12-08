@@ -1,3 +1,4 @@
-Welcome to the printspot-core wiki!
+printspot
+=================
 
-This wiki explains what printspot is, it's functionality and how to communicate with it.
+Printspot is the internal name for the node.js part of FormideOS. This includes the communication between the online socketserver, the qclient, katana (slicing) and all the different interfaces for manufacturers.
