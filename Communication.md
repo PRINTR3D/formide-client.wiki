@@ -4,34 +4,269 @@ There are 2 types of communication possible:
 2. Static via a JSON api
 
 ## Realtime
-As a dashboard, the following channels are available to write to printspot-core:
-* dashboard_push_printer_gcode (code)
-* dashboard_push_printer_home
-* dashboard_push_printer_jog (axis, dist)
-* dashboard_push_printer_start (printjobID, hash)
-* dashboard_push_printer_pause
-* dashboard_push_printer_resume
-* dashboard_push_printer_stop
-* dashboard_push_printer_temp_ext (temp, extnr)
-* dashboard_push_printer_temp_bed (temp)
-* dashboard_push_printer_lcd_message (message)
-* dashboard_push_printer_extrude (dist, extnr)
-* dashboard_push_printer_retract (dist, extnr)
-* dashboard_push_printer_fan (fannr, speed)
-* dashboard_push_printer_reconnect
-* dashboard_push_printer_autolevel,
-* dashboard_push_printer_door_open (nectar only)
-* dashboard_push_printer_door_close (nectar only)
-* dashboard_push_software_version (ask for driver software version)
+The following channels will be pushed by the core to the client driver software
 
-The core sends message back via these channels:
-* client_push_printer_status (a lot of status info about the printer and driver)
-* client_push_printer_finished (printer hash finished printing)
-* client_push_software_version (driver software version)
-* client_push_printer_connect (printer connected)
-* client_push_printer_disconnect (printer disconnected)
-* client_push_printer_error (driver error)
-* client_push_notification (general notification)
+###### dashboard_push_printer_gcode
+```
+{
+    "type": "dashboard_push_printer_gcode",
+    "data": {
+        "code": "G100"
+    }
+}
+```
+
+###### dashboard_push_printer_home
+```
+{
+    "type": "dashboard_push_printer_home",
+    "data": {}
+}
+```
+
+###### dashboard_push_printer_jog
+```
+{
+    "type": "dashboard_push_printer_jog",
+    "data": {
+        "axis": "x",
+        "dist": 100
+    }
+}
+```
+
+###### dashboard_push_printer_start
+```
+{
+    "type": "dashboard_push_printer_start",
+    "data": {
+        "printjobID": 1,
+        "hash": "/home/printspot/files/gcode/RANDOMHASH"
+    }
+}
+```
+
+###### dashboard_push_printer_pause
+```
+{
+    "type": "dashboard_push_printer_pause",
+    "data": {}
+}
+```
+
+###### dashboard_push_printer_resume
+```
+{
+    "type": "dashboard_push_printer_resume",
+    "data": {}
+}
+```
+
+###### dashboard_push_printer_stop
+```
+{
+    "type": "dashboard_push_printer_stop",
+    "data": {}
+}
+```
+
+###### dashboard_push_printer_temp_ext
+```
+{
+    "type": "dashboard_push_printer_temp_ext",
+    "data": {
+        "temp": 210,
+        "extnr": "extruder0"
+    }
+}
+```
+
+###### dashboard_push_printer_temp_bed (temp)
+```
+{
+    "type": "dashboard_push_printer_temp_bed",
+    "data": {
+        "temp": 50
+    }
+}
+```
+
+###### dashboard_push_printer_lcd_message
+```
+{
+    "type": "dashboard_push_printer_lcd_message",
+    "data": {
+        "message": "I'M ON LCD!"
+    }
+}
+```
+
+###### dashboard_push_printer_extrude
+```
+{
+    "type": "dashboard_push_printer_extrude",
+    "data": {
+        "dist": 100,
+        "extnr": "extruder0"
+    }
+}
+```
+
+###### dashboard_push_printer_retract
+```
+{
+    "type": "dashboard_push_printer_retract",
+    "data": {
+        "dist": 100,
+        "extnr": "extruder0"
+    }
+}
+```
+
+###### dashboard_push_printer_fan
+```
+{
+    "type": "dashboard_push_printer_fan",
+    "data": {
+        "fannr": 0,
+        "speed": 100
+    }
+}
+```
+
+###### dashboard_push_printer_reconnect
+```
+{
+    "type": "dashboard_push_printer_reconnect",
+    "data": {}
+}
+```
+
+###### dashboard_push_printer_autolevel
+```
+{
+    "type": "dashboard_push_printer_autolevel",
+    "data": {}
+}
+```
+
+###### dashboard_push_printer_door_open (nectar only)
+```
+{
+    "type": "dashboard_push_printer_door_open",
+    "data": {}
+}
+```
+
+###### dashboard_push_printer_door_close (nectar only)
+```
+{
+    "type": "dashboard_push_printer_door_close",
+    "data": {}
+}
+```
+
+###### dashboard_push_software_version (ask for driver software version)
+```
+{
+    "type": "dashboard_push_software_version",
+    "data": {}
+}
+```
+
+The driver should send the following channels back to the core
+###### client_push_printer_status (push status of the printer, preferably every 1 or 2 seconds)
+```
+{
+    "type": "client_push_printer_status",
+    "data": {
+        "status": "printing",
+        "progress": 45,
+	"printjobID": 1,
+	"extruders":
+	[
+	    {
+	        "name": "beehead_extruder1",
+		"temp": 177,
+		"targettemp": 195,
+		"filament":
+		{
+		    "material": 0,
+		    "currentLength": 1000,
+		    "totalLength": 3000,
+		    "red": 0,
+		    "green": 0,
+		    "blue": 255
+		}
+	    },
+	    {
+	        "name": "beehead_extruder2",
+		"temp": 49,
+		"targettemp": 210,
+		"filament":
+		{
+		    "material": 0,
+		    "currentLength": 1000,
+		    "totalLength": 3000,
+		    "red": 34,
+		    "green": 157,
+		    "blue": 145
+	        }
+	    }
+	],
+	"bed":
+	{
+	    "temp": 45,
+	    "targettemp": 50
+        }
+    }
+}
+```
+
+###### client_push_printer_finished (printer hash finished printing)
+```
+{
+    "type": "client_push_printer_finished",
+    "data": {}
+}
+```
+
+###### client_push_software_version (driver software version)
+```
+{
+    "type": "client_push_software_version",
+    "data": {
+        "version": 0.4.0
+    }
+}
+```
+
+###### client_push_printer_connect (printer connected)
+```
+{
+    "type": "client_push_printer_connect",
+    "data": {}
+}
+```
+
+###### client_push_printer_disconnect (printer disconnected)
+```
+{
+    "type": "client_push_printer_disconnect",
+    "data": {}
+}
+```
+
+###### client_push_printer_error (driver error)
+```
+{
+    "type": "client_push_printer_disconnect",
+    "data": {
+        "code": 100,
+        "message": "printer not found"
+    }
+}
+```
 
 ## Static
 
