@@ -268,6 +268,16 @@ The driver should send the following channels back to the core
 }
 ```
 
+###### client_push_notification (driver error)
+```
+{
+    "type": "client_push_notification",
+    "data": {
+        "message": "This is the notification message"
+    }
+}
+```
+
 ## Static
 
 #### sliceprofiles
@@ -323,5 +333,6 @@ The driver should send the following channels back to the core
 - GET /session
 
 #### slicing and queue
+- GET /getqueue (queue items including modelfile and printjob relationships)
 - POST /slicing
 - POST /addtoqueue
