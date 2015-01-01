@@ -268,7 +268,7 @@ The driver should send the following channels back to the core
 }
 ```
 
-###### client_push_notification (driver error)
+###### client_push_notification (general notification to show up in interface)
 ```
 {
     "type": "client_push_notification",
