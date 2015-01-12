@@ -7,7 +7,7 @@ There are 2 types of communication possible:
 2. Static via a JSON api
 
 ## Realtime
-The following channels will be pushed by the core to the client driver software
+The following channels are pushed by printspot-core to the printer driver.
 
 ###### dashboard_push_printer_gcode
 ```
@@ -177,7 +177,7 @@ The following channels will be pushed by the core to the client driver software
 }
 ```
 
-The driver should send the following channels back to the core
+The following channels are pushed by the driver to printspot-core
 ###### client_push_printer_status (push status of the printer, preferably every 1 or 2 seconds)
 ```
 {
@@ -230,7 +230,9 @@ The driver should send the following channels back to the core
 ```
 {
     "type": "client_push_printer_finished",
-    "data": {}
+    "data": {
+        "printjobID": 1
+    }
 }
 ```
 
@@ -244,39 +246,13 @@ The driver should send the following channels back to the core
 }
 ```
 
-###### client_push_printer_connect (printer connected)
-```
-{
-    "type": "client_push_printer_connect",
-    "data": {}
-}
-```
-
-###### client_push_printer_disconnect (printer disconnected)
-```
-{
-    "type": "client_push_printer_disconnect",
-    "data": {}
-}
-```
-
 ###### client_push_printer_error (driver error)
 ```
 {
     "type": "client_push_printer_disconnect",
     "data": {
-        "code": 100,
+        "code": 404,
         "message": "printer not found"
-    }
-}
-```
-
-###### client_push_notification (general notification to show up in interface)
-```
-{
-    "type": "client_push_notification",
-    "data": {
-        "message": "This is the notification message"
     }
 }
 ```
