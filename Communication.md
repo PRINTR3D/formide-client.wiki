@@ -1,5 +1,5 @@
 ## System overview
-![diagram](https://drive.google.com/open?id=0B15YCi1-ZPQ5c1pJOFNVX3E5T2c&authuser=0)
+![diagram](https://lh3.googleusercontent.com/ZFEzoLBjqxodmrG8ZaoBPgFDKTX3BGybaAUyP-5B08wsQ7hsWU00GW1Wx0VKDOZmXHhdZvZxszI=w1256-h595)
 
 There are 2 types of communication possible:
 
