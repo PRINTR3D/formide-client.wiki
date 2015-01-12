@@ -1,3 +1,6 @@
+## System overview
+![diagram](https://drive.google.com/open?id=0B15YCi1-ZPQ5c1pJOFNVX3E5T2c&authuser=0)
+
 There are 2 types of communication possible:
 
 1. Real time via web sockets
