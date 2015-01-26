@@ -13,17 +13,19 @@
 
 ## Install interface
 - Download an interface app from GitHub or check one out
-- Put it a folder in the /home/pi/printspot folder (gitignore should ignore this interface folder)
+- Put it a folder in the /home/pi/printspot/interfaces folder (gitignore should ignore this interface folder). You can rename this folder after you installed it so it's easier to boot with the --interface command.
 
 ## Setup
-- run core/utils/setup.js first to populate the database, more advanced setup will come later
+- Install node.js dependencies with npm update.
+- See the start section and use the --setup argument.
 
 ## Start
+- Go to the /core folder in printspot-core
 - Start up the printer driver (Formidium or NectarClient) that hosts a TCP server on port 1338
-- Run node start.js --interface=printspot-formide-dashboard (port 1336 for interface, 1337 for core). Defaults to FormideOS when --interface is not given.
-- Add --dev for debug info
+- Run node bootstrap.js --interface={interface_folder_name}. Defaults to FormideOS when --interface is not given.
 - Add --driver when no printer driver client is available (port 1338)
 - Add --slicer when no slicer is available (port 1339)
+- Add --setup when you run printspot-core for the first time. This will init the sqlite database
 
 ## Local dashboard
-- Go to your browser (http://localhost:1336 during development)
+- Go to your browser (http://localhost:1336)
