@@ -1,20 +1,23 @@
-Here's what the folder structure should look like in order to make everything work via start.js.
+Here's what the folder structure should look like in order to make everything work. You can change the storage and uploads paths, but be sure to update the json files in core/config/production.
 
-- printspot
+- uploads
+  - gcode
+  - images
+  - modelfiles
+  - tmp
+- storage
+  - printspot.sqlite
+- formidium (driver)
+- katana-slicer (slicer)
+- interface-formide (example)
+- core
+  - config
   - logs (not in git)
   - node_modules (not in git)
-  - core
-  - interfaces (not in git)
-        - INTERFACE_FOLDER_1
-        - INTERFACE_FOLDER_1
-  - printspot-katana-simulator
-  - printspot-qclient-simulator
-  - uploads (not in git)
-        - modelfiles
-        - gcode
-        - tmp
-        - images
-  - start.js
+  - bootstrap.js
+  - managers
+  - utils
+  - Printspot.js
 
 Before starting:
 - We advise to put the main printspot folder in a directory like /home or /var/node
