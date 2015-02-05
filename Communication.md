@@ -1,4 +1,4 @@
-There are 2 types of communication possible:
+There are 3 types of communication possible:
 
 1. Websocket API
 2. HTTP API
