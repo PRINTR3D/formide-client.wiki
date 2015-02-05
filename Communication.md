@@ -3,133 +3,135 @@
 
 There are 2 types of communication possible:
 
-1. Real time via web sockets
-2. Static via a JSON api
+1. Websocket API
+2. HTTP API
+3. TCP (comm. with printer drivers)
 
 ## Realtime
 The following channels are pushed by printspot-core to the printer driver.
 
-###### dashboard_push_printer_gcode
+###### gcode
 ```
 {
-    "type": "dashboard_push_printer_gcode",
+    "type": "gcode",
     "data": {
         "code": "G100"
     }
 }
 ```
 
-###### dashboard_push_printer_home
+###### home
 ```
 {
-    "type": "dashboard_push_printer_home",
+    "type": "home",
     "data": {}
 }
 ```
 
-###### dashboard_push_printer_jog
+###### jog
 ```
 {
-    "type": "dashboard_push_printer_jog",
+    "type": "jog",
     "data": {
         "axis": "x",
         "dist": 100
+        "distmode": "mm"
     }
 }
 ```
 
-###### dashboard_push_printer_start
+###### start
 ```
 {
-    "type": "dashboard_push_printer_start",
+    "type": "start",
     "data": {
         "printjobID": 1,
-        "hash": "/home/printspot/files/gcode/RANDOMHASH"
+        "hash": "/absolute/path/to/file/RANDOMHASH"
     }
 }
 ```
 
-###### dashboard_push_printer_pause
+###### pause
 ```
 {
-    "type": "dashboard_push_printer_pause",
+    "type": "pause",
     "data": {}
 }
 ```
 
-###### dashboard_push_printer_resume
+###### resume
 ```
 {
-    "type": "dashboard_push_printer_resume",
+    "type": "resume",
     "data": {}
 }
 ```
 
-###### dashboard_push_printer_stop
+###### stop
 ```
 {
-    "type": "dashboard_push_printer_stop",
+    "type": "stop",
     "data": {}
 }
 ```
 
-###### dashboard_push_printer_temp_ext
+###### temp_extruder
 ```
 {
-    "type": "dashboard_push_printer_temp_ext",
+    "type": "temp_extruder",
     "data": {
         "temp": 210,
-        "extnr": "extruder0"
+        "extnr": 0
     }
 }
 ```
 
-###### dashboard_push_printer_temp_bed (temp)
+###### temp_bed
 ```
 {
-    "type": "dashboard_push_printer_temp_bed",
+    "type": "temp_bed",
     "data": {
         "temp": 50
     }
 }
 ```
 
-###### dashboard_push_printer_lcd_message
+###### lcd_message
 ```
 {
-    "type": "dashboard_push_printer_lcd_message",
+    "type": "lcd_message",
     "data": {
         "message": "I'M ON LCD!"
     }
 }
 ```
 
-###### dashboard_push_printer_extrude
+###### extrude
 ```
 {
-    "type": "dashboard_push_printer_extrude",
+    "type": "extrude",
     "data": {
         "dist": 100,
-        "extnr": "extruder0"
+        "extnr": 0
     }
 }
 ```
 
-###### dashboard_push_printer_retract
+###### retract
 ```
 {
-    "type": "dashboard_push_printer_retract",
+    "type": "retract",
     "data": {
         "dist": 100,
-        "extnr": "extruder0"
+        "extnr": 0
     }
 }
 ```
 
-###### dashboard_push_printer_fan
+###### fan
 ```
 {
-    "type": "dashboard_push_printer_fan",
+    "type": "fan",
     "data": {
         "fannr": 0,
         "speed": 100
@@ -137,51 +139,43 @@ The following channels are pushed by printspot-core to the printer driver.
 }
 ```
 
-###### dashboard_push_printer_reconnect
+###### reconnect
 ```
 {
-    "type": "dashboard_push_printer_reconnect",
+    "type": "reconnect",
     "data": {}
 }
 ```
 
-###### dashboard_push_printer_autolevel
+###### autolevel
 ```
 {
-    "type": "dashboard_push_printer_autolevel",
+    "type": "autolevel",
     "data": {}
 }
 ```
 
-###### dashboard_push_printer_door_open (nectar only)
+###### door_open (nectar only)
 ```
 {
-    "type": "dashboard_push_printer_door_open",
+    "type": "door_open",
     "data": {}
 }
 ```
 
-###### dashboard_push_printer_door_close (nectar only)
+###### door_close (nectar only)
 ```
 {
-    "type": "dashboard_push_printer_door_close",
-    "data": {}
-}
-```
-
-###### dashboard_push_software_version (ask for driver software version)
-```
-{
-    "type": "dashboard_push_software_version",
+    "type": "door_close",
     "data": {}
 }
 ```
 
 The following channels are pushed by the driver to printspot-core
-###### client_push_printer_status (push status of the printer, preferably every 1 or 2 seconds)
+###### status (push status of the printer, preferably every 1 or 2 seconds)
 ```
 {
-    "type": "client_push_printer_status",
+    "type": "status",
     "data": {
         "status": "printing",
         "progress": 45,
@@ -226,30 +220,20 @@ The following channels are pushed by the driver to printspot-core
 }
 ```
 
-###### client_push_printer_finished (printer hash finished printing)
+###### finished
 ```
 {
-    "type": "client_push_printer_finished",
+    "type": "finished",
     "data": {
         "printjobID": 1
     }
 }
 ```
 
-###### client_push_software_version (driver software version)
+###### error (driver error)
 ```
 {
-    "type": "client_push_software_version",
-    "data": {
-        "version": 0.4.0
-    }
-}
-```
-
-###### client_push_printer_error (driver error)
-```
-{
-    "type": "client_push_printer_disconnect",
+    "type": "error",
     "data": {
         "code": 404,
         "message": "printer not found"
