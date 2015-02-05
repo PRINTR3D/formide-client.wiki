@@ -1,6 +1,3 @@
-## System overview
-![diagram](https://lh3.googleusercontent.com/ZFEzoLBjqxodmrG8ZaoBPgFDKTX3BGybaAUyP-5B08wsQ7hsWU00GW1Wx0VKDOZmXHhdZvZxszI=w1256-h595)
-
 There are 2 types of communication possible:
 
 1. Websocket API
