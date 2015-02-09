@@ -6,11 +6,12 @@ Here's what the folder structure should look like in order to make everything wo
   - modelfiles
   - tmp
 - storage
+  - printspot.log
   - printspot.sqlite
-- formidium (driver)
+- formideOS-driver (driver)
 - katana-slicer (slicer)
-- interface-formide (example)
-- core
+- formideOS-interface (example)
+- formideOS-client
   - config
   - logs (not in git)
   - node_modules (not in git)
@@ -20,5 +21,5 @@ Here's what the folder structure should look like in order to make everything wo
   - Printspot.js
 
 Before starting:
-- We advise to put the main printspot folder in a directory like /home or /var/node
+- We advise to put the main printspot folder in a directory like /home/debian/formideOS or /var/node/formideOS
 - The folders logs, node_modules, interfaces and uploads should be created before running the app
