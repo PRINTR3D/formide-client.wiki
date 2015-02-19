@@ -285,6 +285,7 @@ The following channels are pushed by the driver to printspot-core
 #### queue
 - GET /api/queue
 - GET /api/queue/:id
+- POST /api/queue
 - DELETE /api/queue/:id
 
 #### session
@@ -294,4 +295,3 @@ The following channels are pushed by the driver to printspot-core
 
 #### slicing and queue
 - POST /slicing
-- POST /addtoqueue
