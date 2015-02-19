@@ -1,53 +1,23 @@
-This is an example init.d script:
-
-```
-#!/bin/bash
-
-### BEGIN INIT INFO
-# Provides:             formideos
-# Required-Start:
-# Required-Stop:
-# Default-Start:
-# Default-Stop:
-# Short-Description:    FormideOS client, driver, slicer and dashboard
-### END INIT INFO
-
-case "$1" in
-
-    start)
-        cd /home/debian/formideOS/formideOS-drivers/ClientDriver/Debug
-        sudo ./ClientDriver &
-
-        cd /home/debian/formideOS/formideOS-drivers/formideOS/Debug
-        sudo ./formideOS &
-
-        cd /home/debian/formideOS/katana-slicer/katana/Debug
-        sudo ./katana &
-
-        cd /home/debian/formideOS/formideOS-client
-        sudo node bootstrap.js
-    ;;
-
-    *)
-		echo "Usage: /etc/init.d/formideos {start}"
-		exit 1
-	;;
-
-esac
-```
+All formideOS repo's (client, drivers, katana) have init.d scripts in the `scripts` folder of that repo. You can use these the following way:
 
 Install with:
 
-1. `sudo cp formideos /etc/init.d/formideos`
+1. `sudo cp SCRIPTNAME /etc/init.d/SCRIPTNAME `
 
-2. `sudo chmod 755 /etc/init.d/formideos`
+2. `sudo chmod 755 /etc/init.d/SCRIPTNAME `
 
-3. `sudo chown root:root /etc/init.d/formideos`
+3. `sudo chown root:root /etc/init.d/SCRIPTNAME `
 
-Run with:
+Commands:
 
-1. `sudo /etc/init.d/formideos start`
+1. Start: `sudo /etc/init.d/SCRIPTNAME start`
 
-Autostart with:
+2. Stop `sudo /etc/init.d/SCRIPTNAME stop`
 
-1. `sudo update-rc.d formideos start`
+3. Restart `sudo /etc/init.d/SCRIPTNAME restart`
+
+4. Status `sudo /etc/init.d/SCRIPTNAME status`
+
+Add to boot sequence with:
+
+1. `sudo update-rc.d SCRIPTNAME start`
