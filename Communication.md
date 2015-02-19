@@ -293,6 +293,5 @@ The following channels are pushed by the driver to printspot-core
 - GET /session
 
 #### slicing and queue
-- GET /getqueue (queue items including modelfile and printjob relationships)
 - POST /slicing
 - POST /addtoqueue
