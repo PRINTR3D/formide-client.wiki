@@ -37,6 +37,7 @@ esac
 ```
 
 Install with:
+
 1. `sudo cp formideos /etc/init.d/formideos`
 
 2. `sudo chmod 755 /etc/init.d/formideos`
@@ -44,7 +45,9 @@ Install with:
 3. `sudo chown root:root /etc/init.d/formideos`
 
 Run with:
+
 1. `sudo /etc/init.d/formideos start`
 
 Autostart with:
+
 1. `sudo update-rc.d formideos start`
