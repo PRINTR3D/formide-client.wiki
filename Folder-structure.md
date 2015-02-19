@@ -21,5 +21,5 @@ Here's what the folder structure should look like in order to make everything wo
   - Printspot.js
 
 Before starting:
-- We advise to put the main printspot folder in a directory like /home/debian/formideOS or /var/node/formideOS
+- We advise to put this in a directory like /home/debian/formideOS
 - The folders logs, node_modules, interfaces and uploads should be created before running the app
