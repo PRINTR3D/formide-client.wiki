@@ -1,6 +1,6 @@
 This is an example init.d script:
 
-```
+`
 #!/bin/bash
 
 ### BEGIN INIT INFO
@@ -34,10 +34,10 @@ case "$1" in
 	;;
 
 esac
-```
+`
 
 Install with:
-1. `sudo cp formideos /etc/init.d/formideos'
+1. `sudo cp formideos /etc/init.d/formideos`
 2. `sudo chmod 755 /etc/init.d/formideos`
 3. `sudo chown root:root /etc/init.d/formideos`
 
