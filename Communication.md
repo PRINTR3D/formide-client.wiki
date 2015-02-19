@@ -2,7 +2,7 @@ There are 3 types of communication possible:
 
 1. Websocket API
 2. HTTP API
-3. TCP (comm. with printer drivers)
+3. TCP (comm. with printer drivers and slicer)
 
 ## Realtime
 The following channels are pushed by printspot-core to the printer driver.
