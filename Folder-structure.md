@@ -14,5 +14,5 @@ Here's what the folder structure should look like in order to make everything wo
   - printspot.sqlite
 
 Before starting:
-- We advise to put this in a directory like /home/debian/formideOS
-- The folders run npm update in all node.js related repo's to ensure that all dependencies are installed
+- We advise to put this in a directory like `/home/debian/formideOS`
+- The folders run `npm update` in all node.js related repo's to ensure that all dependencies are installed
