@@ -18,5 +18,7 @@ This guide shows the steps of the setup process and the endpoints that the setup
     * ```token``` The random token to match in the API
 
 ## Formide API endpoints
-* ```POST``` ```/cauth/v1/register``` Confirm registration from webpage (with token)
+* ```GET``` ```/cauth/v1/status``` Get the status of client
+    * ```token``` The random token
+* ```POST``` ```/cauth/v1/register``` Confirm registration and attach to account
     * ```token``` The random token
