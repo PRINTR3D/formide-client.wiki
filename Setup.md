@@ -9,3 +9,14 @@ This guide shows the steps of the setup process and the endpoints that the setup
 6. When not successful, it will return to AP mode and the webpage will show a try again error.
 7. When successful, the webpage will show a success message and you can now enter your Formide Cloud credentials (webpage has been polling the API with the same random token to see if client registration was successful).
 8. After entering your credentials (or creating an account), you can setup your first printer.
+
+## Local endpoints
+* ```GET``` ```/api/setup/networks``` Get a list of networks
+* ```POST``` ```/api/setup/token``` Send wifi credentials and token
+    * ```wifi_ssid``` The SSID of the wifi network
+    * ```wifi_password``` The password of the wifi network
+    * ```token``` The random token to match in the API
+
+## Formide API endpoints
+* ```POST``` ```/cauth/v1/register``` Confirm registration from webpage (with token)
+    * ```token``` The random token
