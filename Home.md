@@ -15,4 +15,4 @@ We want 3D printing to be accessible by anyone. That's why we set out with 2 goa
 FORMIDEOS is built on 3 pillars: easy coding, extensibility and community. We want many developers to work with FORMIDEOS, either contribute to the core of the OS or write new modules for it. We decided to use node.js (javascript) as the main language so we have a consistent language on both the back-end and front-end. Next to that, it's relatively easy to get into and it already has incredible momentum.
 
 ## More
-For more information about FORMIDEOS, visit [printr.nl/producs/formideos](http://printr.nl/products/formideos)
+For more information about FORMIDEOS, visit [printr.nl/products/formideos](http://printr.nl/products/formideos). For more developer information, visit [developers.formide.com/docs#formideos.introduction](https://developers.formide.com/docs#formideos.introduction).
