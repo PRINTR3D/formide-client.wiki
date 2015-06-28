@@ -10,4 +10,9 @@ FORMIDEOS is a universal operating system for 3D printers created by Printr B.V.
 * Formide cloud platform: a 3D printing cloud platform with many features, one of them being a remote connection for formideOS. You can control your 3D printer online via any device or invite friends to use it as well.
 
 ## Philosophy
-We want 3D printing to be accessible by anyone. That's why we set out with 2 goals: making 3D printing really easy for people to use and making 3D printing accessible for developers as well. We strongly believe that 3D printing needs far better software in order to make it to the big masses. FORMIDEOS is our first step towards this mass adoption. FORMIDEOS is built on 3 pillars: easy coding, extensibility and community. We want many developers to work with FORMIDEOS, either contribute to the core of the OS or write new modules for it. We decided to use node.js (javascript) as the main language so we have a consistent language on both the back-end and front-end. Next to that, it's relatively easy to get into and it already has incredible momentum.
+We want 3D printing to be accessible by anyone. That's why we set out with 2 goals: making 3D printing really easy for people to use and making 3D printing accessible for developers as well. We strongly believe that 3D printing needs far better software in order to make it to the big masses. FORMIDEOS is our first step towards this mass adoption.
+
+FORMIDEOS is built on 3 pillars: easy coding, extensibility and community. We want many developers to work with FORMIDEOS, either contribute to the core of the OS or write new modules for it. We decided to use node.js (javascript) as the main language so we have a consistent language on both the back-end and front-end. Next to that, it's relatively easy to get into and it already has incredible momentum.
+
+## More
+For more information about FORMIDEOS, visit [printr.nl/producs/formideos](http://printr.nl/products/formideos)
