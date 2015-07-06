@@ -1,9 +1,9 @@
 You can use an init.d script to run FORMIDEOS as a service or autostart it when your device boots:
 
 ```
-$ cp scripts/formideos /etc/init.d/formideos
-$ chmod 755 /etc/init.d/formideos
-$ chown root:root /etc/init.d/formideos
+$ sudo cp scripts/formideos /etc/init.d/formideos
+$ sudo chmod 755 /etc/init.d/formideos
+$ sudo chown root:root /etc/init.d/formideos
 ```
 
 Commands:
@@ -18,3 +18,4 @@ Add to boot sequence with:
 ```
 $ update-rc.d formideos start
 ```
+Or add the line `formideos start` to `/etc/rc.d`.
