@@ -1,21 +1,11 @@
-You can use an init.d script to run FORMIDEOS as a service or autostart it when your device boots:
+You can follow these steps to have the formideos process ran automatically when your device boots. This only works on ubuntu/debian based linux systems.
+
+First, login as root user or run `sudo su` to switch to the root user.
+Then go to the /etc/rc.local file by doing `vi /etc/rc.local` or `nano /etc/rc.local`.
+
+Add the following lines to the end of this file: 
 
 ```
-$ sudo cp scripts/formideos /etc/init.d/formideos
-$ sudo chmod 755 /etc/init.d/formideos
-$ sudo chown root:root /etc/init.d/formideos
+# Run FORMIDEOS on boot
+formideos || exit 1
 ```
-
-Commands:
-```
-$ /etc/init.d/formideos start || service formideos start
-$ /etc/init.d/formideos stop || service formideos stop
-$ /etc/init.d/formideos restart || service formideos restart
-$ /etc/init.d/formideos status || service formideos status
-```
-
-Add to boot sequence with:
-```
-$ update-rc.d formideos start
-```
-Or add the line `formideos start` to `/etc/rc.d`.
