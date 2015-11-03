@@ -1,6 +1,5 @@
 **Table of Contents**
 
-* [Welcome](https://github.com/PRINTR3D/formideOS-client/wiki)
 * [Welcome](https://github.com/PRINTR3D/formide-client/wiki)
 * [Installation](https://github.com/PRINTR3D/formide-client/wiki/installation)
 * [Environment](https://github.com/PRINTR3D/formide-client/wiki/Environment)
