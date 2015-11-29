@@ -15,7 +15,7 @@
 {
   "message": "File uploaded",
   "uploadedFile": {
-    "user": 2,
+    "createdBy": 2,
     "client": 1,
     "hash": "46ea3307-d887-4bff-bfbb-7c00f8bd2fda",
     "prettyname": "White_House.stl",
@@ -31,9 +31,3 @@
   }
 }
 ```
-
-### `POST` /files/upload/url
-**Description:** Upload a file from a remote URL.
-
-### `POST` /files/upload/geometry
-**Description:** Upload three.js geometry data to create a binary STL file from.
