@@ -1,7 +1,5 @@
 All error responses of the API are the same. They contain an error code (which is also in the http header), a plain text message and an error object with details (if the api is not running in production).
 
-All errors are also logged to Google Cloud Logging, including error stacks in production.
-
 **Response:**
 ``` json
 {
