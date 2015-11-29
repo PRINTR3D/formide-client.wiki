@@ -18,14 +18,14 @@
 | **name** | **type** | **details** |
 |:---|:---|:---|
 | files | Array | IDs of the files to slice |
-| sliceprofile | String | ID of the sliceprofile to use |
+| sliceProfile | String | ID of the sliceprofile to use |
 | materials | Array | IDs of the material settings to use |
 | printer | String | ID of the printer settings to use |
 | settings | Object | Object that contains information about slice settings (see example) |
 
 **Example request:**
 
-```js
+```json
 {
     "files": [1],
     "sliceProfile": 1,
