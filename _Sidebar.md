@@ -10,6 +10,7 @@
     - [Websockets](https://github.com/PRINTR3D/formide-client/wiki/Api-Websockets)
 * [Endpoints]()
     - [Auth & Users](https://github.com/PRINTR3D/formide-client/wiki/Api-Auth)
+    - [Cloud](https://github.com/PRINTR3D/formide-client/wiki/Api-Cloud)
     - [Slicer](https://github.com/PRINTR3D/formide-client/wiki/Api-Slicer)
     - [Upload](https://github.com/PRINTR3D/formide-client/wiki/Api-Upload)
     - [Download](https://github.com/PRINTR3D/formide-client/wiki/Api-Download)
