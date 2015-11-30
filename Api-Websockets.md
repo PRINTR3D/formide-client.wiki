@@ -22,6 +22,7 @@ As you can see, after connecting to the API with socket.io, you need to emit an 
 You can listen to real time events from any connected printer. This includes connecting/disconnecting printers, status updates, print progress and notifications from your active prints.
 
 ### Connected
+Triggered when new printer was found on serial connection.
 
 ```
 socket.on('printer.connected', function(data) {
@@ -35,7 +36,23 @@ socket.on('printer.connected', function(data) {
 });
 ```
 
+### Online
+Triggered when connecting to printer was successful and baudrate was detected.
+
+```
+socket.on('online', function(data) {
+    // do something with data
+    // data looks like this:
+    
+    /* {
+        device: "DEVICE_ID",
+        port: "SERIAL_PORT_NAME"
+    } */
+});
+```
+
 ### Disconnected
+Triggered when serial connection to printer is terminated.
 
 ```
 socket.on('printer.disconnected', function(data) {
