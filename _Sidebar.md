@@ -5,7 +5,6 @@
 * [Environment](https://github.com/PRINTR3D/formide-client/wiki/Environment)
 * [Autostarting](https://github.com/PRINTR3D/formideOS-client/wiki/Autostarting)
 * [Api](https://github.com/PRINTR3D/formide-client/wiki/Api)
-    - [Authorization](https://github.com/PRINTR3D/formide-client/wiki/Api-Authorization)
     - [Errors](https://github.com/PRINTR3D/formide-client/wiki/Api-Errors)
     - [Websockets](https://github.com/PRINTR3D/formide-client/wiki/Api-Websockets)
 * [Endpoints]()
