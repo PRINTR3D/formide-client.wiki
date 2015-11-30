@@ -1,4 +1,3 @@
----
 ## Events
 You can listen to real time events from the client through a websocket connection.
 
@@ -22,7 +21,6 @@ As you can see, after connecting to the API with socket.io, you need to emit an 
 ## Printer
 You can listen to real time events from any connected printer. This includes connecting/disconnecting printers, status updates, print progress and notifications from your active prints.
 
----
 ### Connected
 
 ```
@@ -37,7 +35,6 @@ socket.on('printer.connected', function(data) {
 });
 ```
 
----
 ### Disconnected
 
 ```
@@ -52,7 +49,6 @@ socket.on('printer.disconnected', function(data) {
 });
 ```
 
----
 ### Status
 
 ```
@@ -66,7 +62,6 @@ socket.on('printer.status', function(status) {
 });
 ```
 
----
 ### Started
 
 ```
@@ -82,7 +77,6 @@ socket.on('printer.started', function(data) {
 });
 ```
 
----
 ### Paused
 
 ```
@@ -98,7 +92,6 @@ socket.on('printer.paused', function(data) {
 });
 ```
 
----
 ### Resumed
 
 ```
@@ -114,7 +107,6 @@ socket.on('printer.resumed', function(data) {
 });
 ```
 
----
 ### Stopped
 
 ```
@@ -130,7 +122,6 @@ socket.on('printer.stopped', function(data) {
 });
 ```
 
----
 ### Finished
 
 ```
@@ -149,7 +140,6 @@ socket.on('printer.finished', function(data) {
 });
 ```
 
----
 ### Setup
 To setup a new printer, you can listen to `printer.connected` and check if the port that's in the data object is already configured or not. This is already taken care of by the default interface that ships with the client.
 
@@ -157,7 +147,6 @@ To setup a new printer, you can listen to `printer.connected` and check if the p
 ## Slicer
 The slicer module outputs events when you started slicing, when a slice is finished or when an error occurred. You can for example notify a user that slicing finished by using these events.
 
----
 ### Started
 When the slicer started slicing, you get an event with data about the slice job.
 
@@ -172,7 +161,6 @@ socket.on('slicer.started', function(data) {
 });
 ```
 
----
 ### Finished
 When the slicer finished slicing, you get an event with data about the finished slice job.
 
@@ -187,7 +175,6 @@ socket.on('slicer.finished', function(data) {
 });
 ```
 
----
 ### Failed
 When an error occured during slicing, you'll receive an failed event with information about the error.
 
