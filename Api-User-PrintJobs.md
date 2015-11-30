@@ -1,12 +1,6 @@
 ### `GET` /db/printjobs
 **Description:** Get all printjobs of user.
 
-**Scope:** resource.read
-
-**Parameters:**
-[pagination](https://github.com/PRINTR3D/formide-api/wiki/Api-Pagination),
-[selection](https://github.com/PRINTR3D/formide-api/wiki/Api-Selection)
-
 **Response:**
 
 ```js
