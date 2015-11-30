@@ -1,12 +1,6 @@
 ### `GET` /db/sliceprofiles
 **Description:** Get all sliceprofiles of user.
 
-**Scope:** resource.read
-
-**Parameters:**
-[pagination](https://github.com/PRINTR3D/formide-api/wiki/Api-Pagination),
-[selection](https://github.com/PRINTR3D/formide-api/wiki/Api-Selection)
-
 **Response:**
 
 ```js
@@ -41,10 +35,6 @@
         "repeatEvery": 0
       },
       "infill": {
-        "customPatternSize": "1000 1000",
-        "customPattern": [
-          "1000,0 500,1000 0,0"
-        ],
         "amount": 20,
         "overlap": 15,
         "pattern": "INFILL_AUTOMATIC",
@@ -139,7 +129,6 @@
         "layerHeight": 200
       }
     },
-    "tags": null,
     "createdAt": "2015-10-22T16:15:44.507Z",
     "updatedAt": "2015-10-22T16:15:44.508Z",
     "id": 1
@@ -149,8 +138,6 @@
 
 ### `GET` /db/sliceprofiles/:id
 **Description:** Get a single sliceprofile.
-
-**Scope:** resource.read
 
 **Response:**
 
@@ -185,10 +172,6 @@
         "repeatEvery": 0
       },
       "infill": {
-        "customPatternSize": "1000 1000",
-        "customPattern": [
-          "1000,0 500,1000 0,0"
-        ],
         "amount": 20,
         "overlap": 15,
         "pattern": "INFILL_AUTOMATIC",
@@ -283,7 +266,6 @@
         "layerHeight": 200
       }
     },
-    "tags": null,
     "createdAt": "2015-10-22T16:21:21.125Z",
     "updatedAt": "2015-10-22T16:21:21.125Z",
     "id": 2
@@ -293,15 +275,12 @@
 ### `POST` /db/sliceprofiles
 **Description:** Create a sliceprofile.
 
-**Scope:** resource.write
-
 **Parameters:**
 
 | **name** | **type** | **details** |
 |:---|:---|:---|
 | name | String | Name of the sliceprofile |
 | settings | Object | All the settings in the sliceprofile (see slicer reference) |
-| tags | Array | Tags to identify sliceprofile for future use |
 
 **Response:**
 
@@ -315,15 +294,12 @@
 ### `PUT` /db/sliceprofiles/:id
 **Description:** Update a sliceprofile.
 
-**Scope:** resource.write
-
 **Parameters:**
 
 | **name** | **type** | **details** |
 |:---|:---|:---|
 | name | String | Name of the sliceprofile |
 | settings | Object | All the settings in the sliceprofile (see slicer reference) |
-| tags | Array | Tags to identify sliceprofile for future use |
 
 **Response:**
 
