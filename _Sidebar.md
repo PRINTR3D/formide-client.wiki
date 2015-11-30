@@ -2,8 +2,6 @@
 
 * [Welcome](https://github.com/PRINTR3D/formide-client/wiki)
 * [Installation](https://github.com/PRINTR3D/formide-client/wiki/installation)
-* [Environment](https://github.com/PRINTR3D/formide-client/wiki/Environment)
-* [Autostarting](https://github.com/PRINTR3D/formideOS-client/wiki/Autostarting)
 * [WebSocket Api](https://github.com/PRINTR3D/formide-client/wiki/Api-Websockets)
 * [HTTP Api](https://github.com/PRINTR3D/formide-client/wiki/Api)
     - [Errors](https://github.com/PRINTR3D/formide-client/wiki/Api-Errors)
