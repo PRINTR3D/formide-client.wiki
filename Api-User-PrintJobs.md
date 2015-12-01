@@ -6,11 +6,15 @@
 ```js
 [
   {
-    "files": [{ FILE_OBJECT }],
-    "materials": [{ MATERIAL_OBJECT }],
+    "files": [
+      { FILE }
+    ],
+    "materials": [
+      { MATERIAL }
+    ],
     "createdBy": 2,
-    "printer": { PRINTER_OBJECT },
-    "sliceProfile": { SLICEPROFILE_OBJECT },
+    "printer": { PRINTER },
+    "sliceProfile": { SLICEPROFILE },
     "sliceFinished": true,
     "sliceSettings": { SLICESETTINGS },
     "sliceMethod": "cloud",
@@ -27,7 +31,7 @@
       "amount": 2413,
       "time": 2413,
       "totalTime": 8696,
-      "steps": [ SLICER_STEPS ]
+      "steps": [ SLICESTEPS ]
     }
   }
 ]
