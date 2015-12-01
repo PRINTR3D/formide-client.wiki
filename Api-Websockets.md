@@ -3,7 +3,7 @@ You can listen to real time events from the client through a websocket connectio
 
 You can connect to the websocket events with a socket.io client. Here's an example how to connect using socket.io for browser:
 
-```
+``` js
 var socket = io("http://YOUR_FORMIDE_CLIENT_IP:1337");
 
 // Emit authentication. You need an API access token and the type is 'user'
@@ -24,13 +24,12 @@ You can listen to real time events from any connected printer. This includes con
 ### Connected
 Triggered when new printer was found on serial connection.
 
-```
+``` js
 socket.on('printer.connected', function(data) {
     // do something with data
     // data looks like this:
     
     /* {
-        device: "DEVICE_ID",
         port: "SERIAL_PORT_NAME"
     } */
 });
@@ -39,13 +38,12 @@ socket.on('printer.connected', function(data) {
 ### Online
 Triggered when connecting to printer was successful and baudrate was detected.
 
-```
+``` js
 socket.on('online', function(data) {
     // do something with data
     // data looks like this:
     
     /* {
-        device: "DEVICE_ID",
         port: "SERIAL_PORT_NAME"
     } */
 });
@@ -54,13 +52,12 @@ socket.on('online', function(data) {
 ### Disconnected
 Triggered when serial connection to printer is terminated.
 
-```
+``` js
 socket.on('printer.disconnected', function(data) {
     // do something with data
     // data looks like this:
     
     /* {
-        device: "DEVICE_ID",
         port: "SERIAL_PORT_NAME"
     } */
 });
@@ -68,26 +65,25 @@ socket.on('printer.disconnected', function(data) {
 
 ### Status
 
-```
+``` js
 socket.on('printer.status', function(status) {
     // do something with status
     // status looks like this:
     
     /* {
-        device: "DEVICE_ID",
+
     } */
 });
 ```
 
 ### Started
 
-```
+``` js
 socket.on('printer.started', function(data) {
     // do something with data
     // data looks like this:
     
     /* {
-        device: "DEVICE_ID",
         port: "SERIAL_PORT_NAME",
         printjobID: ID_OF_CURRENT_PRINTJOB
     } */
@@ -96,13 +92,12 @@ socket.on('printer.started', function(data) {
 
 ### Paused
 
-```
+``` js
 socket.on('printer.paused', function(data) {
     // do something with data
     // data looks like this:
     
     /* {
-        device: "DEVICE_ID",
         port: "SERIAL_PORT_NAME",
         printjobID: ID_OF_CURRENT_PRINTJOB
     } */
@@ -111,13 +106,12 @@ socket.on('printer.paused', function(data) {
 
 ### Resumed
 
-```
+``` js
 socket.on('printer.resumed', function(data) {
     // do something with data
     // data looks like this:
     
     /* {
-        device: "DEVICE_ID",
         port: "SERIAL_PORT_NAME",
         printjobID: ID_OF_CURRENT_PRINTJOB
     } */
@@ -126,28 +120,26 @@ socket.on('printer.resumed', function(data) {
 
 ### Stopped
 
-```
+``` js
 socket.on('printer.stopped', function(data) {
     // do something with data
     // data looks like this:
     
     /* {
-        device: "DEVICE_ID",
         port: "SERIAL_PORT_NAME",
-        printjobID: ID_OF_CURRENT_PRINTJOB
+        printJobId: ID_OF_CURRENT_PRINTJOB
     } */
 });
 ```
 
 ### Finished
 
-```
+``` js
 socket.on('printer.finished', function(data) {
     // do something with data
     // data looks like this:
     
     /* {
-        device: "DEVICE_ID",
         port: "SERIAL_PORT_NAME",
         printjobID: ID_OF_CURRENT_PRINTJOB,
         stats: {
@@ -167,7 +159,7 @@ The slicer module outputs events when you started slicing, when a slice is finis
 ### Started
 When the slicer started slicing, you get an event with data about the slice job.
 
-```
+``` js
 socket.on('slicer.started', function(data) {
     // do something with data
     // data looks like this:
@@ -181,7 +173,7 @@ socket.on('slicer.started', function(data) {
 ### Finished
 When the slicer finished slicing, you get an event with data about the finished slice job.
 
-```
+``` js
 socket.on('slicer.finished', function(data) {
     // do something with data
     // data looks like this:
@@ -195,7 +187,7 @@ socket.on('slicer.finished', function(data) {
 ### Failed
 When an error occured during slicing, you'll receive an failed event with information about the error.
 
-```
+``` js
 socket.on('slicer.failed', function(data) {
     // do something with data
     // data looks like this:
