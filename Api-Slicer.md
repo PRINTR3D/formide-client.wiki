@@ -7,6 +7,7 @@
 { REFERENCE_FILE }
 ```
 
+For more information about slice settings, please visit [developers.formide.com/#/docs/katana](https://developers.formide.com/#/docs/katana/).
 
 ### `POST` /slicer/slice
 **Description:** Send a slice request to the cloud slicer. The cloud slicer works with pub/sub queues and the slicer output will be logged in the database when it's done slicing.
@@ -151,3 +152,5 @@
     }
 }
 ```
+
+For more information about slice settings, please visit [developers.formide.com/#/docs/katana](https://developers.formide.com/#/docs/katana/).
