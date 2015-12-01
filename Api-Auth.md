@@ -144,6 +144,15 @@
 ### `POST` /users
 **Description:** Add a user. Needs admin permission.
 
+**Parameters:**
+
+| **name** | **type** | **details** |
+|:---|:---|:---|
+| email | String | A valid email address, unique |
+| password | String | The password associated to this account |
+| isAdmin | Boolean | Should  be admin, optional parameter |
+| isOwner | Boolean | Should  be owner, optional parameter |
+
 **Response:**
 
 ```js
@@ -162,6 +171,15 @@
 
 ### `PUT` /users/:id
 **Description:** Edit a user. Needs admin permission.
+
+**Parameters:**
+
+| **name** | **type** | **details** |
+|:---|:---|:---|
+| email | String | A valid email address, unique |
+| password | String | The password associated to this account |
+| isAdmin | Boolean | Should  be admin, optional parameter |
+| isOwner | Boolean | Should  be owner, optional parameter |
 
 **Response:**
 
