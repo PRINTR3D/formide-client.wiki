@@ -1,10 +1,6 @@
 ### `GET` /db/files
 **Description:** Get a list of file uploaded by user or used apps.
 
-**Parameters:**
-[pagination](https://github.com/PRINTR3D/formide-api/wiki/Api-Pagination),
-[selection](https://github.com/PRINTR3D/formide-api/wiki/Api-Selection)
-
 **Response:** Includes information about the client (app) that uploaded the file and an array of image hashes.
 
 ```js
