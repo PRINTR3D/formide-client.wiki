@@ -73,10 +73,27 @@
 ### `POST` /auth/tokens
 **Description:** Add an access token manually. Useful for development. Needs admin permission.
 
+**Parameters:**
+
+| **name** | **type** | **details** |
+|:---|:---|:---|
+| permissions | Array | Permissions needed for this access token. |
+
 **Response:**
 
 ```js
-[]
+{
+  "message": "Access token created",
+  "accessToken": {
+    "permissions": [],
+    "createdBy": 1,
+    "sessionOrigin": "local",
+    "token": "7b063f89-4557-4c63-a826-10acbcf58f2a",
+    "createdAt": "2015-12-01T16:08:51.755Z",
+    "updatedAt": "2015-12-01T16:08:51.755Z",
+    "id": 174
+  }
+}
 ```
 
 ### `DELETE` /auth/tokens/:token
