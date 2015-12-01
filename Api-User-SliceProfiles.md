@@ -34,6 +34,8 @@ For more information about slice settings, please visit [developers.formide.com/
 }
 ```
 
+For more information about slice settings, please visit [developers.formide.com/#/docs/katana](https://developers.formide.com/#/docs/katana/).
+
 ### `POST` /db/sliceprofiles
 **Description:** Create a sliceprofile.
 
@@ -53,6 +55,8 @@ For more information about slice settings, please visit [developers.formide.com/
 }
 ```
 
+For more information about slice settings, please visit [developers.formide.com/#/docs/katana](https://developers.formide.com/#/docs/katana/).
+
 ### `PUT` /db/sliceprofiles/:id
 **Description:** Update a sliceprofile.
 
@@ -68,9 +72,11 @@ For more information about slice settings, please visit [developers.formide.com/
 ```js
 {
 	"message": "Sliceprofile updated",
-	"sliceProfile": { SLICEPROFILE_OBJECT }
+	"sliceProfile": { SLICEPROFILE }
 }
 ```
+
+For more information about slice settings, please visit [developers.formide.com/#/docs/katana](https://developers.formide.com/#/docs/katana/).
 
 ### `DELETE` /db/sliceprofiles/:id
 **Description:** Delete a sliceprofile.
