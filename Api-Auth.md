@@ -48,7 +48,26 @@
 **Response:**
 
 ```js
-[]
+[
+  {
+    "createdBy": {
+      "email": "admin@local",
+      "isAdmin": true,
+      "isOwner": false,
+      "createdAt": "2015-11-06T13:25:54.256Z",
+      "updatedAt": "2015-11-06T13:25:54.256Z",
+      "id": 1
+    },
+    "sessionOrigin": "local",
+    "permissions": [
+      "admin"
+    ],
+    "token": "c4692348-c1e3-4876-ae51-8c2895493ad9",
+    "createdAt": "2015-12-01T15:57:41.397Z",
+    "updatedAt": "2015-12-01T15:57:41.397Z",
+    "id": 173
+  }
+]
 ```
 
 ### `POST` /auth/tokens
