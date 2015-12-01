@@ -11,7 +11,11 @@ OK
 **Description:** Register device to cloud (uses websocket connection to cloud).
 
 **Parameters:** 
-
+| **name** | **type** | **details** |
+|:---|:---|:---|
+| ownerEmail | String | A valid email address |
+| ownerPassword | String | A valid email address |
+| registerToken | String | Token to use for registration |
 
 **Response:**
 
