@@ -22,11 +22,24 @@
 **Response:**
 
 ```js
-[
-  {
-    "access_token": "YOUR_ACCESS_TOKEN"
-  }
-]
+{
+  "createdBy": {
+    "email": "admin@local",
+    "isAdmin": true,
+    "isOwner": false,
+    "createdAt": "2015-11-06T13:25:54.256Z",
+    "updatedAt": "2015-11-06T13:25:54.256Z",
+    "id": 1
+  },
+  "sessionOrigin": "local",
+  "permissions": [
+    "admin"
+  ],
+  "token": "769c25d4-bd9b-4d34-9d05-1e003fc9c068",
+  "createdAt": "2015-12-01T15:56:46.026Z",
+  "updatedAt": "2015-12-01T15:56:46.026Z",
+  "id": 171
+}
 ```
 
 ### `GET` /auth/tokens
