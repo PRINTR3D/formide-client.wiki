@@ -103,7 +103,7 @@
 
 ```js
 {
-  "message": ""
+  "message": "Access token deleted"
 }
 ```
 
