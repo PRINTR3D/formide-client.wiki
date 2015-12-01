@@ -113,7 +113,16 @@
 **Response:**
 
 ```js
-[]
+[
+  {
+    "email": "admin@local",
+    "isAdmin": true,
+    "isOwner": false,
+    "createdAt": "2015-11-06T13:25:54.256Z",
+    "updatedAt": "2015-11-06T13:25:54.256Z",
+    "id": 1
+  }
+]
 ```
 
 ### `GET` /users/:id
@@ -122,7 +131,14 @@
 **Response:**
 
 ```js
-{}
+{
+  "email": "admin@local",
+  "isAdmin": true,
+  "isOwner": false,
+  "createdAt": "2015-11-06T13:25:54.256Z",
+  "updatedAt": "2015-11-06T13:25:54.256Z",
+  "id": 1
+}
 ```
 
 ### `POST` /users
@@ -132,7 +148,15 @@
 
 ```js
 {
-  "message": ""
+  "message": "User created",
+  "user": {
+    "email": "user2@local",
+    "isAdmin": false,
+    "isOwner": false,
+    "createdAt": "2015-12-01T16:14:21.919Z",
+    "updatedAt": "2015-12-01T16:14:21.919Z",
+    "id": 8
+  }
 }
 ```
 
@@ -143,7 +167,15 @@
 
 ```js
 {
-  "message": ""
+  "message": "User updated",
+  "user": {
+    "email": "user2@local",
+    "isAdmin": false,
+    "isOwner": false,
+    "createdAt": "2015-12-01T16:14:21.919Z",
+    "updatedAt": "2015-12-01T16:14:21.919Z",
+    "id": 8
+  }
 }
 ```
 
@@ -154,6 +186,6 @@
 
 ```js
 {
-  "message": ""
+  "message": "User deleted"
 }
 ```
