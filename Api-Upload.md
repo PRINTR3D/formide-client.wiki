@@ -23,8 +23,6 @@
     "filetype": "text/stl",
     "filesize": "0",
     "folder": "/",
-    "public": false,
-    "downloads": "0",
     "createdAt": "2015-10-28T10:33:52.942Z",
     "updatedAt": "2015-10-28T10:33:52.942Z",
     "id": 1
