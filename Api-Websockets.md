@@ -71,7 +71,24 @@ socket.on('printer.status', function(status) {
     // status looks like this:
     
     /* {
-
+        "extruders":[
+            {
+                "id":0,
+                "temp":200,
+                "targetTemp":200
+            }
+        ],
+        "bed":{
+            "temp":40,
+            "targetTemp":50
+        },
+        "port":"/dev/ttyUSB0",
+        "status":"printing",
+        "timeStarted":"2015-10-03.12:34",
+        "timeNow":"2015-10-03.13:57",
+        "baudrate":250000,
+        "printJobId":9,
+        "progress":40
     } */
 });
 ```
