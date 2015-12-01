@@ -7,6 +7,7 @@
 [
   {
     "createdBy": 2,
+    "version": "1.0.6",
     "name": "New Sliceprofile",
     "settings": { SLICESETTINGS },
     "createdAt": "2015-10-22T16:15:44.507Z",
@@ -26,6 +27,7 @@ For more information about slice settings, please visit [developers.formide.com/
 ```js
 {
     "createdBy": 2,
+    "version": "1.0.6",
     "name": "New Sliceprofile",
     "settings": { SLICESETTINGS },
     "createdAt": "2015-10-22T16:21:21.125Z",
