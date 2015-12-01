@@ -83,14 +83,11 @@
     "printJob": {
         "files": [{
             "createdBy": 2,
-            "client": 626,
             "hash": "56ff191a-0a23-43f2-a38f-597a1f79764e",
             "prettyname": "table_thingy.stl",
             "filename": "table_thingy.stl",
             "filetype": "text/stl",
             "filesize": "0",
-            "public": false,
-            "downloads": "0",
             "createdAt": "2015-10-20T14:48:31.510Z",
             "updatedAt": "2015-10-20T14:48:31.512Z",
             "id": 2
@@ -104,24 +101,15 @@
             "bedTemperature": 50,
             "firstLayersBedTemperature": 60,
             "feedrate": 100,
-            "public": false,
-            "tags": null,
             "createdBy": 2,
-            "preset": false,
             "createdAt": "2015-10-22T15:17:37.652Z",
             "updatedAt": "2015-10-22T15:17:37.652Z",
             "id": 2
         }],
         "createdBy": {
-            "username": "chris",
             "createdAt": "2015-10-15T14:33:08.646Z",
             "updatedAt": "2015-10-27T21:40:06.127Z",
             "id": 2,
-            "avatar": "7f9ea724-64fe-4759-acf0-bf2bcceb70a5",
-            "google": {
-                "id": "101081757596816207144",
-                "accessToken": "ya29.GQLhENVkEnJVS3doejUMQM35aAv3RYXzpRKkJakTbEWH7npwkBRVX7sKZYzxh-8q5dYWz2g"
-            }
         },
         "printer": {
             "name": "Test Printer",
@@ -147,12 +135,8 @@
             "gcodeFlavour": "GCODE_FLAVOR_REPRAP",
             "startGcode": [],
             "endGcode": [],
-            "parent": 2,
             "createdBy": 2,
-            "public": false,
             "type": "fdm",
-            "downloads": "0",
-            "preset": false,
             "createdAt": "2015-10-20T18:17:26.035Z",
             "updatedAt": "2015-10-20T18:17:26.035Z",
             "id": 1
@@ -293,9 +277,6 @@
                 }],
                 "bucketOut": "formide-gcode"
             },
-            "public": false,
-            "tags": null,
-            "preset": false,
             "createdAt": "2015-10-22T16:22:37.614Z",
             "updatedAt": "2015-10-27T23:38:20.303Z",
             "id": 3,
@@ -484,7 +465,6 @@
             }],
             "bucketOut": "formide-gcode"
         }
-    },
-    "pubsub": ["2361016582382"]
+    }
 }
 ```
