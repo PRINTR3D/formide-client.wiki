@@ -36,3 +36,5 @@
   }
 ]
 ```
+
+For more information about slice settings, please visit [developers.formide.com/#/docs/katana](https://developers.formide.com/#/docs/katana/).
