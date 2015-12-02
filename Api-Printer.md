@@ -4,7 +4,28 @@
 **Response:**
 
 ```
-
+{
+  "tty.usbmodem1411": {
+    "extruders": [
+      {
+        "id": 0,
+        "temp": 25,
+        "targetTemp": 0
+      }
+    ],
+    "bed": {
+      "temp": 0,
+      "targetTemp": 0
+    },
+    "port": "/dev/tty.usbmodem1411",
+    "status": "online",
+    "timeStarted": "",
+    "timeNow": "",
+    "baudrate": 250000,
+    "printjobID": 0,
+    "progress": 0
+  }
+}
 ```
 
 ### `GET` /printer/:port/commands
