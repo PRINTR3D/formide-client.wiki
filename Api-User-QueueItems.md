@@ -1,1 +1,35 @@
 In order to send a printJob to a printer (aka print a printJob), you have to add it to the print queue for that printer. The queue gives you the option to put multiple printJobs in the queue, and even to have multiple users adding items to the queue.
+
+### `GET` /db/queue
+**Description:** Get the queue (for all printers or a specific printer).
+
+**Parameters:** To get the queue for a single printer, add the port of that printer as query parameter to the request (`?port=SERIAL_PORT`).
+
+**Response:**
+
+```json
+
+```
+
+### `POST` /db/queue
+**Description:** Add a printJob to the queue of a printer (by serial port).
+
+**Parameters:**
+
+**Response:**
+
+``` json
+{
+  "message": "Printjob added to queue",
+  "queueItem": {
+    "origin": "local",
+    "gcode": "qig5nteJZerG5yHLSvaKkg7NZT8Ln666oOEsHVDIQcYPTPziM6",
+    "printJob": 47,
+    "port": "tty.usbmodem1411",
+    "status": "queued",
+    "createdAt": "2015-12-02T12:06:03.069Z",
+    "updatedAt": "2015-12-02T12:06:03.069Z",
+    "id": 1
+  }
+}
+```
