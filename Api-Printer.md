@@ -126,6 +126,12 @@
 ### `GET` /printer/:port/start
 **Description:** Start a new print on printer connected to this port.
 
+**Parameters:** 
+
+| **name** | **type** | **details** |
+|:---|:---|:---|
+| queueItem | Int | ID of the queueItem to print |
+
 **Response:**
 
 ``` json
@@ -147,7 +153,9 @@ Response when no printer is connected to the specified port. The HTTP response c
 **Response:**
 
 ``` json
-
+{
+  "message": "Printer stopping"
+}
 ```
 
 ### `GET` /printer/:port/pause
@@ -156,7 +164,9 @@ Response when no printer is connected to the specified port. The HTTP response c
 **Response:**
 
 ``` json
-
+{
+  "message": "Printer pausing"
+}
 ```
 
 ### `GET` /printer/:port/resume
@@ -165,7 +175,9 @@ Response when no printer is connected to the specified port. The HTTP response c
 **Response:**
 
 ``` json
-
+{
+  "message": "Printer resuming"
+}
 ```
 
 ### `GET` /printer/:port/:command
@@ -174,5 +186,7 @@ Response when no printer is connected to the specified port. The HTTP response c
 **Response:**
 
 ``` json
-"OK"
+{
+  "message": "Running command"
+}
 ```
