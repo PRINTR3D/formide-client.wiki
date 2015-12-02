@@ -49,3 +49,14 @@ In order to send a printJob to a printer (aka print a printJob), you have to add
   }
 }
 ```
+
+### `DELETE` /db/queue/:id
+**Description:** Remove item from the queue
+
+**Response:**
+
+``` json
+{
+   "message": "Queueitem deleted"
+}
+```
