@@ -2,6 +2,7 @@
 
 * [Welcome](https://github.com/PRINTR3D/formide-client/wiki)
 * [Installation](https://developers.formide.com/#/docs/client/install/npm/)
+* [Data flow](https://github.com/PRINTR3D/formide-client/wiki/Flow)
 * [WebSocket Api](https://github.com/PRINTR3D/formide-client/wiki/Api-Websockets)
 * [HTTP Api](https://github.com/PRINTR3D/formide-client/wiki/Api)
     - [Errors](https://github.com/PRINTR3D/formide-client/wiki/Api-Errors)
