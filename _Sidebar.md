@@ -9,7 +9,7 @@
         - [Auth & Users](https://github.com/PRINTR3D/formide-client/wiki/Api-Auth)
         - [Cloud](https://github.com/PRINTR3D/formide-client/wiki/Api-Cloud)
         - [Slicer](https://github.com/PRINTR3D/formide-client/wiki/Api-Slicer)
-        - [Printer](https://github.com/PRINTR3D/formide-client/wiki/Api-Printer)
+        - [Printer control](https://github.com/PRINTR3D/formide-client/wiki/Api-Printer)
         - [Upload](https://github.com/PRINTR3D/formide-client/wiki/Api-Upload)
         - [Download](https://github.com/PRINTR3D/formide-client/wiki/Api-Download)
         - [Files](https://github.com/PRINTR3D/formide-client/wiki/Api-User-Files)
