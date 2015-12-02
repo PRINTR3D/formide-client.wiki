@@ -16,6 +16,11 @@ In order to send a printJob to a printer (aka print a printJob), you have to add
 
 **Parameters:**
 
+| **name** | **type** | **details** |
+|:---|:---|:---|
+| printJob | Int | ID of the printJob to add to the queue. |
+| port | String | Name of the port (queue) to add the printJob to (without the `/dev/` part). |
+
 **Response:**
 
 ``` json
