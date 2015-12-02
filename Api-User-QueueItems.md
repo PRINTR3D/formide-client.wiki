@@ -1,4 +1,4 @@
-In order to send a printJob to a printer (aka print a printJob), you have to add it to the print queue for that printer. The queue gives you the option to put multiple printJobs in the queue, and even to have multiple users adding items to the queue.
+In order to send a printJob to a printer (aka print a printJob), you have to add it to the print queue for that printer. The queue gives you the option to put multiple printJobs in the queue, and even to have multiple users adding items to the queue. We copy the whole printJob model to the queueItem so the data can be accessed locally and via FORMIDE's cloud api as well without needing related models.
 
 ### `GET` /db/queue
 **Description:** Get the queue (for all printers or a specific printer).
@@ -40,7 +40,7 @@ In order to send a printJob to a printer (aka print a printJob), you have to add
   "queueItem": {
     "origin": "local",
     "gcode": "qig5nteJZerG5yHLSvaKkg7NZT8Ln666oOEsHVDIQcYPTPziM6",
-    "printJob": 47,
+    "printJob": { PRINTJOB },
     "port": "tty.usbmodem1411",
     "status": "queued",
     "createdAt": "2015-12-02T12:06:03.069Z",
