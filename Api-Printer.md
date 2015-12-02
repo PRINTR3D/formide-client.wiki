@@ -3,7 +3,7 @@
 
 **Response:**
 
-```
+``` json
 {
   "tty.usbmodem1411": {
     "extruders": [
@@ -33,24 +33,137 @@
 
 **Response:**
 
-```
-
+``` json
+{
+  "home": [
+    "G28"
+  ],
+  "home_x": [
+    "G28 X"
+  ],
+  "home_y": [
+    "G28 Y"
+  ],
+  "home_z": [
+    "G28 Z"
+  ],
+  "jog": [
+    "G91",
+    "G21",
+    "G1 _axis_ _dist_"
+  ],
+  "extrude": [
+    "T_extnr_ ",
+    "G91",
+    "G21",
+    "G1 E _dist_"
+  ],
+  "retract": [
+    "T_extnr_ ",
+    "G91",
+    "G21",
+    "G1 E _dist_"
+  ],
+  "lcd_message": [
+    "M117                     _msg_"
+  ],
+  "temp_bed": [
+    "M140 S_temp_"
+  ],
+  "temp_extruder": [
+    "T_extnr_",
+    "M104 S_temp_"
+  ],
+  "power_on": [
+    "M80"
+  ],
+  "power_off": [
+    "M81"
+  ],
+  "stop_all": [
+    "M112"
+  ],
+  "fan_on": [
+    "M106"
+  ],
+  "fan_off": [
+    "M107"
+  ],
+  "gcode": [
+    "_gcode_"
+  ]
+}
 ```
 
 ### `GET` /printer/:port/status
 **Description:** Get the printer status.
 
+**Response:**
+
+``` json
+{
+  "extruders": [
+    {
+      "id": 0,
+      "temp": 25,
+      "targetTemp": 0
+    }
+  ],
+  "bed": {
+    "temp": 0,
+    "targetTemp": 0
+  },
+  "port": "/dev/tty.usbmodem1411",
+  "status": "online",
+  "timeStarted": "",
+  "timeNow": "",
+  "baudrate": 250000,
+  "printjobID": 0,
+  "progress": 0
+}
+```
+
 ### `GET` /printer/:port/start
 **Description:** Start a new print on printer connected to this port.
+
+**Response:**
+
+``` json
+
+```
 
 ### `GET` /printer/:port/stop
 **Description:** Stop the current print (cannot resume anymore!).
 
+**Response:**
+
+``` json
+
+```
+
 ### `GET` /printer/:port/pause
 **Description:** Pause the current print.
+
+**Response:**
+
+``` json
+
+```
 
 ### `GET` /printer/:port/resume
 **Description:** Resume the current print.
 
+**Response:**
+
+``` json
+
+```
+
 ### `GET` /printer/:port/:command
-**Description:** Send a single gcode command to a printer.
+**Description:** Send a single gcode command to a printer. See the list of possible commands above.
+
+**Response:**
+
+``` json
+"OK"
+```
