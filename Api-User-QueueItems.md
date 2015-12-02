@@ -8,7 +8,18 @@ In order to send a printJob to a printer (aka print a printJob), you have to add
 **Response:**
 
 ```json
-
+[
+  {
+    "printJob": { PRINTJOB },
+    "origin": "local",
+    "gcode": "qig5nteJZerG5yHLSvaKkg7NZT8Ln666oOEsHVDIQcYPTPziM6",
+    "port": "tty.usbmodem1411",
+    "status": "queued",
+    "createdAt": "2015-12-02T12:06:03.069Z",
+    "updatedAt": "2015-12-02T12:06:03.069Z",
+    "id": 1
+  }
+]
 ```
 
 ### `POST` /db/queue
