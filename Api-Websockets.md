@@ -87,7 +87,7 @@ socket.on('printer.status', function(status) {
         "timeStarted":"2015-10-03.12:34",
         "timeNow":"2015-10-03.13:57",
         "baudrate":250000,
-        "printJobId":9,
+        "queueItemId":9,
         "progress":40
     } */
 });
@@ -102,7 +102,7 @@ socket.on('printer.started', function(data) {
     
     /* {
         port: "SERIAL_PORT_NAME",
-        printJobId: ID_OF_CURRENT_PRINTJOB
+        queueItemId: ID_OF_CURRENT_PRINTJOB
     } */
 });
 ```
@@ -116,7 +116,7 @@ socket.on('printer.paused', function(data) {
     
     /* {
         port: "SERIAL_PORT_NAME",
-        printJobId: ID_OF_CURRENT_PRINTJOB
+        queueItemId: ID_OF_CURRENT_PRINTJOB
     } */
 });
 ```
@@ -130,7 +130,7 @@ socket.on('printer.resumed', function(data) {
     
     /* {
         port: "SERIAL_PORT_NAME",
-        printJobId: ID_OF_CURRENT_PRINTJOB
+        queueItemId: ID_OF_CURRENT_PRINTJOB
     } */
 });
 ```
@@ -144,7 +144,7 @@ socket.on('printer.stopped', function(data) {
     
     /* {
         port: "SERIAL_PORT_NAME",
-        printJobId: ID_OF_CURRENT_PRINTJOB
+        queueItemId: ID_OF_CURRENT_PRINTJOB
     } */
 });
 ```
