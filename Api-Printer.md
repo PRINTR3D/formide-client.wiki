@@ -129,7 +129,16 @@
 **Response:**
 
 ``` json
+{
+  "message": "Printer starting"
+}
+```
 
+Response when no printer is connected to the specified port. The HTTP response code will be 500.
+```
+{
+  "message": "No printer connected on this port"
+}
 ```
 
 ### `GET` /printer/:port/stop
