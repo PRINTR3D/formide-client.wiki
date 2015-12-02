@@ -18,3 +18,4 @@
         - [Materials](https://github.com/PRINTR3D/formide-client/wiki/Api-User-Materials)
         - [SliceProfiles](https://github.com/PRINTR3D/formide-client/wiki/Api-User-SliceProfiles)
         - [PrintJobs](https://github.com/PRINTR3D/formide-client/wiki/Api-User-PrintJobs)
+        - [Queue](https://github.com/PRINTR3D/formide-client/wiki/Api-User-QueueItems)
