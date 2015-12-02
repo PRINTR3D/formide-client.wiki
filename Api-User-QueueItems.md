@@ -1,0 +1,1 @@
+In order to send a printJob to a printer (aka print a printJob), you have to add it to the print queue for that printer. The queue gives you the option to put multiple printJobs in the queue, and even to have multiple users adding items to the queue.
