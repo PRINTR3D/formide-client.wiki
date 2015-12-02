@@ -22,7 +22,7 @@
     "timeStarted": "",
     "timeNow": "",
     "baudrate": 250000,
-    "printJobId": 0,
+    "queueItemId": 0,
     "progress": 0
   }
 }
@@ -118,7 +118,7 @@
   "timeStarted": "",
   "timeNow": "",
   "baudrate": 250000,
-  "printjobID": 0,
+  "queueItemId": 0,
   "progress": 0
 }
 ```
