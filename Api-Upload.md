@@ -29,3 +29,16 @@
   }
 }
 ```
+
+### `GET` /files/diskspace
+**Description:** Get available disk space. Will list the `/data` partition which is used on The Element for user data.
+
+**Response:**
+
+```json
+{
+  "free": 74004111360,
+  "status": "READY",
+  "total": 249795969024
+}
+```
