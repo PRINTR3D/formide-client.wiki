@@ -1,4 +1,4 @@
-### `GET` /auth/cloud/alive
+### `GET` /cloud/alive
 **Description:** Get alive signal from device.
 
 **Response:**
@@ -7,7 +7,7 @@
 OK
 ```
 
-### `GET` /auth/cloud/status
+### `GET` /cloud/status
 **Description:** Get WiFi connection status. True for connected and configured, false for otherwise.
 
 **Response:**
@@ -31,11 +31,11 @@ OK
 }
 ```
 
-### `POST` /auth/cloud/setup
+### `POST` /cloud/setup
 **Description:** Go to AP mode (enable access point and reset wifi connection).
 
-### `POST` /auth/cloud/wifi
+### `POST` /cloud/wifi
 **Description:** Connect to a network.
 
-### `POST` /auth/cloud/connect
+### `POST` /cloud/connect
 **Description:** Connect to a network and connect the device to the Formide cloud platform (requires a Formide account).
