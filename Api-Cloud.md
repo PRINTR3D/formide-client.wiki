@@ -18,7 +18,7 @@ OK
 }
 ```
 
-### `GET` /auth/cloud/networks
+### `GET` /cloud/networks
 **Description:** Get a list of nearby WiFi networks to connect to.
 
 **Response:**
