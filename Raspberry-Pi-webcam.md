@@ -1,5 +1,7 @@
 To set up a USB webcam on Raspberry Pi, please follow these steps. This guide assumes you have the latest version of Raspbian installed on your Raspberry Pi and you're using a Raspberry Pi 2 or 3.
 
+Before starting, please connect your USB webcam once and verify it shows up in Linux by running `ls /dev/video*`. That should print out at least `/dev/video0`, which will be the device we're gonna use in our scripts.
+
 ### 1. Create udev rule
 The first thing to do is trigger a system event whenever a USB camera is connected on port `/dev/video0`. We need this trigger later on for our `systemd` service script that will start the webcam software.
 
