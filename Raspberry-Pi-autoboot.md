@@ -23,4 +23,13 @@ WantedBy=multi-user.target
 
 This tells `systemd` to start `formide-client` using NodeJS version 4.7.0 (installed using `nvm`) on boot. It will also restart the client when it crashes (which shouldn't happen of course).
 
+Run the following line to enable the script:
+
+```
+systemctl enable formide-client.service
+```
+
+Depending on your permissions, you might need to use `sudo` for this. If it succeeded, you will see the log confirming creating a symlink in your console.
+
+## 2. Reboot your Pi!
 You can now reboot your Raspberry Pi and watch Formide client automatically start! If you have your Raspberry Pi connected to the Formide cloud platform, you'll see your device come online roughly 1 minute after plugging it in.
